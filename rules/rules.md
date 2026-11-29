@@ -120,7 +120,7 @@ Version 1.7, 2026-11-29 (1.7 reads a pack total in a per-unit field as not a con
   - A value that is false of the item shown is a conflict, on the axis of that value.
   - Example: the Title states `blue kettle` and a red kettle is shown. `kettle` is true. `blue` is false. Color conflict.
   - How similar the stated item and the item shown are does not matter.
-- When the Main Image shows several products or several options, a value is present when any one of them shows it. This holds on every axis.
+- When the Main Image shows several items, a stated value is a conflict only if none of them matches it. This applies to every class.
   - Example: the OTA states `navy`. The image shows twelve pens and one is navy. Not a conflict.
   - Example: the Title states `500ml`. The image shows a `500ml` bottle and a `1L` bottle. Not a conflict.
 - A value that is not visible in the Main Image is not compared.

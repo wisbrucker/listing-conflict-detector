@@ -3,10 +3,11 @@ GOOGLE_CLOUD_LOCATION in the environment (see .env.example)."""
 
 import asyncio
 import os
+import random
 
 
 class Gemini:
-    def __init__(self, model: str, thinking: str | None, retries: int = 4) -> None:
+    def __init__(self, model: str, thinking: str | None, retries: int = 7) -> None:
         from google import genai  # imported here so scoring stored answers needs no Google package
 
         self.model, self.thinking, self.retries = model, thinking, retries
@@ -39,4 +40,4 @@ class Gemini:
             except errors.APIError as e:  # a rate limit or a server error passes; a bad request or bad credentials do not
                 if attempt == self.retries or e.code not in (429, 500, 502, 503, 504):
                     raise
-                await asyncio.sleep(2 ** attempt)
+                await asyncio.sleep(min(2 ** attempt, 30) + random.random())  # spread out, so parallel calls do not retry together
