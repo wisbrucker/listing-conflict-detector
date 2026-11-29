@@ -1,0 +1,1000 @@
+{"itemid": "28873241716", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28056701492", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23423740915", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29242053715", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27136154731", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21691866422", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27074038237", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27013274359", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29120151855", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28992507526", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28350373415", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27115622075", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}]}
+{"itemid": "26689299948", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17355755838", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27078371375", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29262361117", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27545006316", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "1016871016", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28200681880", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28327461670", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "title_ota", "axis": "color"}]}
+{"itemid": "27258976305", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27397056494", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11841065805", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "25342470494", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29202048284", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25757830005", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29185937217", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27906615888", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "11824071074", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29246274065", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28382225836", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25423275978", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28114805737", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28706818392", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26861164280", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29093108718", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28187779312", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28193304418", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "6551614322", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28029098019", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29028705611", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29120047704", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28894725457", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24793705525", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19975330632", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27429110524", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28749154090", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29264799616", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26565004460", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19004582440", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28734582580", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28410036090", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29104183684", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28469026692", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28619904024", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29125154862", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20238161941", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25516457930", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19565696599", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25835487485", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26465388769", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "16108754448", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28660019805", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}, {"pair": "title_ota", "axis": "product"}]}
+{"itemid": "17039562965", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28587438752", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "28247750249", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25642119374", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25516310056", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26686950289", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26492537254", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28002892699", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}, {"pair": "title_ota", "axis": "product"}]}
+{"itemid": "13491305846", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28386138047", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27059138707", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}]}
+{"itemid": "28072393677", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "3643215142", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25752799201", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26583028346", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29283669181", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28209383193", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17818535266", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "7505256930", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27586898202", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29150216160", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29238964074", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28038721316", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24666281228", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25349559869", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29305905435", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28284910473", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}, {"pair": "title_ota", "axis": "size_weight_unit"}]}
+{"itemid": "29143785627", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28120471917", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25879853394", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24991135310", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "80651052", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26841803440", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19308388336", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28890611656", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29327802253", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26565139493", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19987444230", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "11346517503", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29214414024", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21918227", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25150823680", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27454842916", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "product"}]}
+{"itemid": "18046523175", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "28152233349", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17845370390", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26984134558", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27358440414", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25313890947", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22019717202", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "28601553877", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29371070485", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "13685603165", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26938462476", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28983752404", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28909291366", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28441875988", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27876948643", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28819989560", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29339982349", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29425090371", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "898095129", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "26581908218", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26358124271", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28628756685", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29339981440", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28308650663", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "26055594852", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27301391937", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27078205018", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26699194826", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29218082967", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28571441840", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27964101594", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29423285427", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15177866218", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28227984650", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28080968027", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29188257434", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28556897298", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22917482830", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "26583127243", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24720023721", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29012829610", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27871438478", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25128656283", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "11136327392", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26050389570", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13435352764", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27221012585", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27408334694", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27845495256", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2497240987", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28786618699", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28303108362", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25925235144", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27350612566", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26819193893", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28883906335", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "534347668", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}]}
+{"itemid": "27539032052", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27429334833", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "20841818162", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "134086330", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24723133658", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25153071280", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24894058730", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27847231534", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23861928664", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18004733493", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21408743993", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15968735022", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24647593280", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29070271236", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20854739005", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29082651147", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29274795627", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "23504597870", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27646810450", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "20763708047", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "27316475481", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21840813421", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26491421984", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19390048523", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26849322245", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "229029506", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27558528984", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28339236047", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27925396125", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28238263820", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28738315080", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29302553209", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "13843985640", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28254826467", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29362000916", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28949252591", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}]}
+{"itemid": "27560649552", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "15831276616", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18843571262", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28240625548", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}, {"pair": "title_ota", "axis": "size_weight_unit"}]}
+{"itemid": "28369222439", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24535911801", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29328780872", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27846958302", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24432434489", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27988144465", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27191277439", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28885577608", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29350123040", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28435767997", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29089078221", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28179894190", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29233591231", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23860420991", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26452634775", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20476990329", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28124122336", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29343459806", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "26718341628", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "19135884611", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15529088150", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28874269104", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25984900771", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29238760163", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29189492501", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29334843350", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27093952287", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25162980616", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "28529545866", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "15612086830", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28820817474", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29270253656", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27665325746", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24568854235", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17670935450", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29110196456", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28434379703", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29292730330", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28640303049", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "15856006015", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29214146314", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2863928789", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29197773157", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29272595393", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28605758293", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18493120322", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27966513806", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29062173412", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27264013579", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13894347750", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29021169764", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "14675068082", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25885525952", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21497406179", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29305977086", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28183552799", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25759859513", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29325645617", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26654929567", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24977625508", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24511088259", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26687448993", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15197590853", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22352160630", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28916888862", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29242936682", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28544374342", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24055849247", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27794242146", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26091958371", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28223423381", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27868768299", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25299411483", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27774410730", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29218671524", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28239723724", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27955542616", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29058542920", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28389952789", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "title_ota", "axis": "spec_model_contents"}]}
+{"itemid": "29013974048", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29301255601", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28690247512", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "14746229472", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29292410460", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24195943689", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27228548688", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29174425211", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "22055554235", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "29301368073", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "19565484419", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "14374521546", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29189455725", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29337192578", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27616348938", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24803549122", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24537018963", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24873938161", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21455984186", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26927365176", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29269960888", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26458816253", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29117443416", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29220861810", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "21900419253", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28220867568", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19379268159", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28424445032", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25438068727", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28165190225", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23637908342", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29101919343", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27719433574", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20154615034", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "12811260039", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28632939013", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27975702844", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26828807315", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28036154726", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24971132250", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "12707337019", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29195484150", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20557705815", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29052538598", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28947721815", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23545795524", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28389657348", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28902030317", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}, {"pair": "title_ota", "axis": "size_weight_unit"}]}
+{"itemid": "24630005970", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2822808127", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26690637701", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25359273048", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29105564823", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28852474869", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28544791959", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17727746632", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28188083193", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29115722420", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2600861427", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25019302497", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}]}
+{"itemid": "29241924844", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28195144423", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26624853903", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28714095323", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29339981980", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28229961899", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26588382393", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24514315728", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "530495158", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28181204217", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28344062285", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15598275302", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28230787967", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29190306930", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25869174721", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "title_ota", "axis": "color"}]}
+{"itemid": "29314683621", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24438758289", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29089393267", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "5828276326", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27241801711", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24936401003", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "609876535", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28523803121", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29389753505", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28903383324", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28908148268", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "18166563243", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28949969447", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20874157081", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26610388126", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27672930827", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29276044892", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17098190508", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "29283340282", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26513786541", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28412735871", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28697152058", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29193723517", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28174052691", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29293414520", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28536389484", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}]}
+{"itemid": "29268522615", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24191290356", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29218198882", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28898378148", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29259613079", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29230493627", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2519668568", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23986219773", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29280836988", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29185934885", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21800850195", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28322006830", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27484640121", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28654690752", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "29065151612", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26323163468", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "20626392905", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29161455243", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26790615176", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "28599165853", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "27751165373", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29276532659", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15341016302", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20540617379", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "21466177021", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26624985422", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29285459464", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26867916767", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29165038703", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24114345844", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29428986678", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11841067513", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28677860862", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28588354537", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "513636748", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}, {"pair": "title_ota", "axis": "spec_model_contents"}]}
+{"itemid": "29258457141", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27319735699", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "385725882", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "19955597819", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26697119458", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27683678256", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28273261825", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24893745026", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13447196640", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23423647110", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24558737658", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29011261899", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15374637366", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11724121067", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25275098595", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23053986300", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25058026697", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20097696445", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27710389330", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27086331983", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28395227704", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28182744841", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28095892629", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "9829301036", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15457499142", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28471748235", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26092301677", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28061691533", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28431725522", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "23389724730", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28152532950", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28018738369", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27308027610", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29351541895", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29277926597", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "28844023648", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29298014502", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27922272553", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28631715280", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25635328119", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "3669634154", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26541502448", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28105085690", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26472901018", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29258941888", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26671506523", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27022171378", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27437006951", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25275018313", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27618666368", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28778965459", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26439814050", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25491015693", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29029042072", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29106464417", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28963183620", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29034082821", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25696986764", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27359956284", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11913584101", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28142723928", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29013842154", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "3635183612", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29218106886", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26259232293", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25514424952", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26621494086", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "20358807596", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": null}, {"pair": "image_ota", "axis": null}]}
+{"itemid": "28254234003", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "17614419200", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28494978550", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27592466563", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20971233683", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28663715784", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "8507205493", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28392680510", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26164828490", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "301664991", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13452241449", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29294735598", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24655077023", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28645810079", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25820626754", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25752159156", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18630876829", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27216152144", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28422079994", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "28618007527", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27200943571", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25087743110", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29118067728", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "29211473559", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26449372459", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28446539745", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25088664300", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29282008938", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29237421753", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18525978305", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29149179725", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26621229773", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28525577087", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19531249881", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28560850146", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27417024432", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "23053986275", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28392680619", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26286926533", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25318797024", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28846518474", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24888115862", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28480703238", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28569787021", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22617375612", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15219510944", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "521682879", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29331197765", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24651083995", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28370693975", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28507677979", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29276903218", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29071495260", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28085413773", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28058406432", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25823545315", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28405878344", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "953746459", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28370752530", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28829717191", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28511808702", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28186764704", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28207554853", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19658021819", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "6064749105", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26749440980", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29108186992", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28758420718", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29297695352", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28234605597", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28619907328", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24652163354", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29271647542", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28668596118", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27808106415", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29269303822", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28843035173", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23806805736", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29263141326", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28028259625", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26635101025", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27237080423", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "28563885293", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18056617108", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29335249428", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27816086847", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "24687241993", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25194987383", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27593058567", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28624015163", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28314263336", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26622821309", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27783270109", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22466560512", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26514528802", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}, {"pair": "title_ota", "axis": "color"}]}
+{"itemid": "29086739260", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29243529551", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27649288825", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27507322872", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "12540080361", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "14838697748", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26976507711", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28680443393", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27113463325", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29187632395", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19759213310", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21898722015", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24304145216", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28346646306", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21105761116", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28427215609", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "28837435528", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26637908561", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29110520253", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23713374485", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26770734508", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21800467124", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "27338599631", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29135867549", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28838251700", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26031572927", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "5143139902", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29254718514", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "23851313137", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11232751156", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29085879315", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28807373292", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28270338420", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29417811974", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27266847130", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "7503644520", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20274475884", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26953920723", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26787566682", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28576545427", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26332528596", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26830533290", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26251493218", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27504130882", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26935758641", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "24193140737", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28093478228", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26806054892", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29278486269", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25336275111", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28409197518", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27492794782", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24439638712", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27869647678", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27927409179", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}]}
+{"itemid": "4058928866", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29019252343", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27760238053", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20499201654", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13622089839", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "24308746294", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29340239826", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "16767163081", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28352473964", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29252156160", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24634615575", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "27200978258", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29059382340", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15257114435", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": null}, {"pair": "image_ota", "axis": null}, {"pair": "title_ota", "axis": null}]}
+{"itemid": "11733344153", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26263847112", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "26390601475", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15170614088", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28383934600", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "272578823", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23211424320", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20825849840", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28643440871", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28941032514", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29175217846", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13057116729", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25481433786", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "348884", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28971916662", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25689337648", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27306109069", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27963858390", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27975484797", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29268188307", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27720948013", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "21214726517", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28812044894", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26451487522", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27657328499", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27745046933", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "8481775489", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25281450668", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11171220250", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27833317197", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27482934707", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24335215911", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28394651421", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "28843148280", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23517198506", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22508625269", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}]}
+{"itemid": "20585568660", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22207281107", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29218091897", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24385869166", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28318064972", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29147685956", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29303709502", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21204345049", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28798646930", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28673572089", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "12454439595", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28714682307", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26812933989", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24387445701", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28409265542", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "28956263997", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29013944543", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "12964943159", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29340008216", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27138289134", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24736292615", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29304876159", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27657241530", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25826177619", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26740627547", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28347090167", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "17250264835", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25241155830", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27129469713", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28893536306", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27296348522", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28694640762", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29250369996", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27285209788", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "423600931", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28807159976", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24847188274", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27321635387", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24468185184", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "12512884420", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27096878010", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26050696827", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2358414933", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26930810366", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19171915016", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25884077255", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28051706922", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21656072408", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "20623049074", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15031586086", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27095924328", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26547257795", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28521701384", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26232081635", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21486232122", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28989437226", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29406259882", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22000479011", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "16304582843", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}]}
+{"itemid": "28268063856", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27690804900", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "26386992504", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29128271073", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29293504600", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27287325250", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "10726747394", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29160726806", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28474487220", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28035920642", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26621942181", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25042050943", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13248799506", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15761268151", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}, {"pair": "title_ota", "axis": "product"}]}
+{"itemid": "24960631784", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29200231088", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29326755381", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25695550076", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28530438384", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29159392758", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "14150751769", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27757225023", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28002971206", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28193466585", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29250369994", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27723424385", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19520112485", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26842396291", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}, {"pair": "title_ota", "axis": "spec_model_contents"}]}
+{"itemid": "27544276937", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25421958489", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27816466851", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19358945318", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25572916870", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20720054918", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "18421810067", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28639088775", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27251218828", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26836729265", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24314653280", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26029378178", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29392386184", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}]}
+{"itemid": "28370582679", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28192399767", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29218160150", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28763607188", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28563885689", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27408023681", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "23944232770", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29061758419", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27154974148", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28701578802", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}, {"pair": "title_ota", "axis": "color"}]}
+{"itemid": "27467653896", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27679503179", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29052720805", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28590872804", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26848302864", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26573731874", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29336782563", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26456737314", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27754016450", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27913203188", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22505663002", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28336746265", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24992006575", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26526092650", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28441937729", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28947180855", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19877143176", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29143071146", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25980938543", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29288096900", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25467363253", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24991901649", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "6966130136", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26740053154", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27692143562", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "27197355492", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26332000008", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29282150064", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20933854707", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "23653434780", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28885442752", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29157078511", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29079605382", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23374863396", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28100686064", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29200126037", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29155676453", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "22452380423", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27654934313", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28254954319", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27708019903", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25618128640", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "product"}]}
+{"itemid": "29171901467", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "19186785632", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29090825539", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26763307307", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "5010508514", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "3592447533", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28905368066", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26138503799", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "19588873480", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25509230884", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "11232749102", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27825544545", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28281992394", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13885258460", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "19613136028", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "25123464327", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25943664274", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}]}
+{"itemid": "23929551321", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29250458122", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29162000931", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21675670720", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26658615877", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26541779487", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29328911496", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23694298419", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28596068371", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25831659492", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26259250441", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23986219762", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28082553702", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "24867727378", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29051934402", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27398548814", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29100414278", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28214660594", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28523042136", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28221179303", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "15183581276", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26443211769", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "29266608403", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28441766442", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29296157389", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23009160291", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "17897583523", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28481574234", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}, {"pair": "title_ota", "axis": "size_weight_unit"}]}
+{"itemid": "26416958467", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29286392583", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "23701771865", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25475592700", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29143765325", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "19634451074", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26459470545", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29196081585", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28879029582", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27685144598", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27844750149", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}]}
+{"itemid": "23979249422", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26192087577", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29372200183", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26409508230", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26663336018", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28234799298", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29057213037", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "6822621735", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29174157145", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28003219885", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26492537201", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28749837524", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29361407071", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28460735024", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27634915209", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24495142051", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29289261323", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24449338271", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29183747537", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "23116218576", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "25570846057", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28794324343", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29004160659", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28028830250", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27170309325", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27707054917", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28806679742", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25580785426", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26024358508", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28376896131", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26207688530", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26915527140", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": null}, {"pair": "image_ota", "axis": null}, {"pair": "title_ota", "axis": null}]}
+{"itemid": "29090941829", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28395229426", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27335774442", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28761813642", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24714252378", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28311387462", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20232205593", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27821427033", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22439771414", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28410645913", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "14967511429", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26677871620", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "15375473255", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25438637775", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27594700845", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29301239469", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29333129431", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26832742701", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28479193733", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26682159267", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27312916141", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29336796290", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29079204959", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "1070908970", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24636491225", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26468623287", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27773116869", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "22800382599", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "26572931017", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29297686841", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "20202921899", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29144274694", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28377487748", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27476338880", "verdict": "CONFLICT", "conflicts": [{"pair": "image_ota", "axis": "color"}, {"pair": "title_ota", "axis": "color"}]}
+{"itemid": "28982278968", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26297535246", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "8207426174", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28128381127", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27969348375", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24301892438", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25932689999", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "15434119500", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "21429174952", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29080434165", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "25336256725", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "28196133820", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "24659003507", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27791767904", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27542704882", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "spec_model_contents"}, {"pair": "image_ota", "axis": "spec_model_contents"}]}
+{"itemid": "28757874049", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "13519035144", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29256248948", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "2310359418", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29281142136", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28447624801", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29163993654", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29136310702", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "29122286803", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27539198785", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28803808414", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "27742773896", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28645532637", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27963682075", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "14917279633", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29268682541", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26374480523", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27157605909", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "26980328381", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "size_weight_unit"}, {"pair": "image_ota", "axis": "size_weight_unit"}, {"pair": "title_ota", "axis": "size_weight_unit"}]}
+{"itemid": "29240491039", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "24367262168", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "20154299252", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "28386197284", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "color"}, {"pair": "image_ota", "axis": "color"}]}
+{"itemid": "29339970292", "verdict": "NO_CONFLICT", "conflicts": []}
+{"itemid": "27386225356", "verdict": "CONFLICT", "conflicts": [{"pair": "image_title", "axis": "product"}, {"pair": "image_ota", "axis": "product"}, {"pair": "title_ota", "axis": "product"}]}

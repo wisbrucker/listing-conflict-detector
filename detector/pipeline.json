@@ -1,0 +1,9 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "thinking": "MINIMAL",
+  "price_usd_per_million_tokens": {"input": 0.25, "output": 1.5},
+  "calls": [
+    {"name": "colour", "prompt": "prompts/colour.md", "image": true, "resolution": "LOW"},
+    {"name": "text", "prompt": "prompts/text.md", "image": false}
+  ]
+}
