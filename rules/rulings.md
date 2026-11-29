@@ -18,6 +18,7 @@ Conflict (clear opposites):
 - No buttons stated, buttons pictured; pearl buttons stated, brown buttons pictured (25745020115, 27367707733)
 - A stated part is missing or a count of parts differs: backrest, three doors, half-finger glove (28105804801, 28285985575, 28028012270)
 - Zip-up hoodie pictured for a pullover sweatshirt (24580756038)
+- Square neck stated, round collarless neckline pictured (26478973316). The title's "round" there describes the buttons ("round button"), not the neck, so the title does not name both necklines. Owner, 2026-11-28 and 2026-11-29; first filed under "not a conflict" on a wrong reading of the title.
 
 Not a conflict (close enough, overlap, or cannot be told):
 - 3/4 sleeve against long sleeve, in pictures and in text. "Both 3/4 are long." (28932962871, 25537994478, 25164227923, 21808124858)
@@ -30,7 +31,7 @@ Not a conflict (close enough, overlap, or cannot be told):
 - Material that cannot be told from a picture: satin against leather, fleece lining, suede as leather (28992227115, 27804960667, 29183761317)
 - The detail is on a part or variant not fully visible (21415049997, 28435474919)
 - A phrase in the title that is not said to be printed on the item (28923687378, "Pinky Promise")
-- The title names both alternatives, or the option is one of several items pictured (26478973316, 23919116477)
+- The option is one of several items pictured (23919116477)
 
 **Pattern or print** was never open: the SOP's Color line covers a stated pattern that is completely absent.
 

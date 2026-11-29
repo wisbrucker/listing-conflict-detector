@@ -31,7 +31,7 @@ def load_image(row: dict, images_dir: Path | None) -> tuple[bytes, str]:
     return resp.content, resp.headers.get("content-type", "image/jpeg").split(";")[0]
 
 
-async def detect(rows: list[dict], images_dir: Path | None = None, concurrency: int = 16) -> list[dict]:
+async def detect(rows: list[dict], images_dir: Path | None = None, concurrency: int = 8) -> list[dict]:
     """One result per listing: verdict, conflicts, the raw answers and the tokens used. A listing whose picture or call
     fails gets verdict "ERROR" and the reason."""
     from .gemini import Gemini

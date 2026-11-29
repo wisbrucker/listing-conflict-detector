@@ -21,8 +21,8 @@ Every listing is in exactly one set (`set` in both files).
 | `working` | 1,000 | 338 / 662 | Scored. Errors were read here while building the detector |
 | `hard_cases` | 373 | 206 / 167 | Scored. Difficult listings the owner decided one by one |
 | `holdout_1_1000` | 1,000 | 331 / 669 | Scored. First scored unseen, then read and re-labeled |
-| `holdout_1001_1500` | 500 | 146 / 354 | Proof set. Never read while building |
-| `test` | 200 | 91 / 109 | Proof set. Never read while building |
+| `holdout_1001_1500` | 500 | 149 / 351 | Proof set. Never read while building |
+| `test` | 200 | 93 / 107 | Proof set. Never read while building |
 | `holdout_1501_2000` | 500 | 165 / 335 | Sealed for a later test. Do not tune on it |
 | `train` | 7,924 | 2,541 / 5,383 | Free to use: prompt examples, tuning, fine-tuning |
 | `set_aside` | 707 | 498 / 78, and 131 undecided | Still in dispute. In no score |
@@ -58,10 +58,11 @@ Every label was judged on the original Korean title and options and on the pictu
 |---|---|
 | `holdout_1_1000` | 500 listings re-read blind by two labelers. Classes refiled to the current rulebook. Claim-check candidates reviewed |
 | `working`, `hard_cases` | Disputed listings re-read and decided by the owner. Classes refiled. Claim-check candidates reviewed |
-| `holdout_1001_1500`, `test`, `holdout_1501_2000` | None since the first labeling. They are sealed, so nobody has read them |
+| `holdout_1001_1500`, `test` | 179 disputed listings re-read blind by two labelers; 52 labels changed. The people building the detector saw counts only |
+| `holdout_1501_2000` | None since the first labeling. It is sealed, so nobody has read it |
 | `train`, `set_aside` | Disputes decided by the owner. No blind re-read |
 
-The sealed sets therefore carry older labels: a few conflicts may be filed under an older class (for example a
+`holdout_1501_2000` therefore carries older labels: a few conflicts may be filed under an older class (for example a
 character difference under model, where the rulebook now says product).
 
 ## Known defects
@@ -71,5 +72,5 @@ rows, the summary is 3 to 6 words, and the evidence line has the form "Source A:
 an error while any problem remains.
 
 - The five open sets (working, hard cases, holdout 1 to 1,000, train, set aside): 0 problems.
-- The three sealed sets: 179 summaries are missing or longer than 6 words. They were left untouched on purpose, so
+- The two proof sets and the sealed set: 176 summaries are missing or longer than 6 words. They were left untouched on purpose, so
   nobody reads sealed listings. No verdict, pair or class is affected.

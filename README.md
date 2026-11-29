@@ -5,6 +5,9 @@ disagree, and on what.
 
 Runs on Gemini 3.1 Flash-Lite. Two calls per listing. USD 0.90 per 1,000 listings.
 
+**Status.** On the listings it was tuned on, it beats the detector in use ("the bar"). On 700 unseen listings it
+does not: P 86.8 / R 70.7 against the bar's P 88.7 / R 74.4. Details below.
+
 ## Result
 
 "The bar" is the detector in use before this one: prompt v13 flags a listing, prompt v37 confirms it. Same model,
@@ -30,8 +33,32 @@ python -m detector.cli score
 
 - All three sets were used to build the detector. Errors were read on them and their labels were re-checked.
 - They show the detector beats the bar on listings it was tuned on. They do not prove it on unseen listings.
-- The proof on unseen listings (a sealed part of the holdout, and the test set) runs on a frozen version. It is not in
-  this file yet.
+
+### On unseen listings it does not beat the bar
+
+700 listings nobody read while building: holdout 1,001 to 1,500 and the test set. Labels aligned by a blind
+two-labeler read. Run once, 2026-11-29.
+
+| | Result | USD per 1,000 |
+|---|---|---|
+| The bar (v13 + v37) | P 88.7 (180/203) / R 74.4 (180/242) | 1.13 |
+| This detector | P 86.8 (171/197) / R 70.7 (171/242) | 0.90 |
+
+- The lead on the tuning sets was fitting: the code rules were written from errors read there.
+- The bar is better on product against the picture: 14 of 32 found, against 4.
+- This detector is better on size (21 of 43, against 18) and model (18 of 27, against 13). Both come from the text call.
+
+### The bar plus this detector's text call
+
+Scored from stored answers. Found after the 700 were seen, so not yet proven on unseen listings.
+
+| Set | The bar alone | The bar plus the text call |
+|---|---|---|
+| 700 unseen | P 88.7 (180/203) / R 74.4 (180/242) | P 87.6 (204/233) / R 84.3 (204/242) |
+| Tuning sets, 2,373 | P 76.9 (549/714) / R 62.7 (549/875) | P 77.5 (648/836) / R 74.1 (648/875) |
+
+About 10 points more recall at the same precision, for USD 0.33 more per 1,000 (USD 1.46 in all). `holdout_1501_2000`
+is still sealed and is the clean test for it.
 
 ## Against the bar, class by class
 
@@ -96,7 +123,7 @@ Read [rules/README.md](rules/README.md): the classes, how the labels were made, 
 ## The label data
 
 12,204 listings. Each is labeled conflict or no conflict. Each conflict is named: the two sources, the class, a short
-summary, a quote from each side. 4,316 listings carry a conflict.
+summary, a quote from each side. 4,321 listings carry a conflict.
 
 | Use | Listings |
 |---|---|
