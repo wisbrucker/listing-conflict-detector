@@ -26,6 +26,7 @@ What counts as a conflict:
 | [rules/original_policy.md](rules/original_policy.md) | The original one-page policy |
 | [rules/rules.md](rules/rules.md) | The rulebook, version 1.9. The policy written out rule by rule. Section 6 lists where it goes beyond the policy, with the owner's reason for each |
 | [rules/rulings.md](rules/rulings.md) | The owner's calls on cases the rulebook does not spell out |
+| [rules/README.md](rules/README.md) | Policy, rulebook and the bar point by point: what the bar checks, what it finds, and where it misses |
 
 In short: three sources (picture, title, options) give three pairs. Each pair is compared on seven topics: product,
 brand, colour, size, quantity, specs and contents, packaging. A conflict is two values that cannot both be true of the
