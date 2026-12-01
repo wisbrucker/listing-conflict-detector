@@ -1,5 +1,5 @@
 """A listing as the prompts see it. The title is its own wording before the first comma; everything after the first
-comma is option values the site appended, so it counts as options (rules/rules.md, "The three sources")."""
+comma is option values the site appended, so it counts as options (rules/rules.md, section 2, "The sources")."""
 
 import json
 from pathlib import Path

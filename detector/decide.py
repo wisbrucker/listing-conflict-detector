@@ -1,7 +1,8 @@
 """Code decides. The model only writes facts (the colours it sees, the values it reads). This module turns those
 facts into conflicts: pair, class, the stated value and what it was compared with.
 
-Each rule below cites the rulebook (rules/rules.md) or the measurement that put it here. Where a rule is in code and
+Each rule below cites the rulebook it was built under (version 1.7, not kept here; section numbers are that
+version's) or the measurement that put it here. The current rules are rules/rules.md, version 1.9. Where a rule is in code and
 not in the prompt, it is because the prompt line was tried first and did not change the model's answers.
 """
 

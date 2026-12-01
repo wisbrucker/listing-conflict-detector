@@ -5,7 +5,7 @@
       {"pair": "image_title" | "image_ota" | "title_ota", "axis": <class>, "conflict": "3 to 6 word summary",
        "support": "Source A: exact quote or visual vs. Source B: exact quote or visual"}]}
 
-A listing still in dispute has verdict "UNSETTLED" and status "unsettled"; it is in the set_aside set and in no score.
+Version 1 had undecided listings (verdict "UNSETTLED", status "unsettled"); version 2 has none. The check still allows them.
 """
 
 from pathlib import Path

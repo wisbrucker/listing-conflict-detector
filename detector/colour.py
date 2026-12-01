@@ -1,6 +1,7 @@
 """Colour comparison as a table: a stated colour word against the colours read from the picture.
 
-The buckets, the neutral ladder and the khaki reading are those of rules/rules.md section 5 (Color), written as data.
+The buckets, the neutral ladder and the khaki reading are those of rulebook 1.7 section 5 (Color), written as data.
+The current rules (rules/rules.md, version 1.9) are stricter: colours match only when they are the same colour.
 One addition that is not in the rulebook: silver matches grey and light grey (a grey laptop is read as silver).
 
 Left unread on purpose: letter codes beyond the rulebook's list (the rulebook: not stated), and words between two
